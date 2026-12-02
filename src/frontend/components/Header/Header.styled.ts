@@ -44,7 +44,7 @@ export const NavBarBrand = styled(Link)`
 
 export const BrandImg = styled.img.attrs({
   src: '/images/POD 7 E-Commerce Logo.png',
-  alt: 'DigitalWitch',
+  alt: 'POD 7',
 })`
   width: 280px;
   height: auto;
