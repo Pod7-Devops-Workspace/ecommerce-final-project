@@ -43,7 +43,7 @@ export const NavBarBrand = styled(Link)`
 `;
 
 export const BrandImg = styled.img.attrs({
-  src: '/images/digitalwitch-logo.svg',
+  src: '/images/POD 7 E-Commerce Logo.png',
   alt: 'DigitalWitch',
 })`
   width: 280px;
