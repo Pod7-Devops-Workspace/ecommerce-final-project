@@ -12,7 +12,6 @@ const Banner = () => {
       </S.ImageContainer>
       <S.TextContainer>
         <S.Title>Welcome to POD 7 E-commerce website</S.Title>
-        <S.Subtitle>Professional Cloud Security + DevOps Training</S.Subtitle>
         <Link href="#hot-products"><S.GoShoppingButton>Start shopping</S.GoShoppingButton></Link>
       </S.TextContainer>
     </S.Banner>
