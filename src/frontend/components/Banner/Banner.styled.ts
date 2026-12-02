@@ -16,7 +16,7 @@ export const Banner = styled.div`
 `;
 
 export const BannerImg = styled.img.attrs({
-  src: '/images/digitalwitch-banner.webp',
+  src: '/images/POD-7 Image.png',
   alt: 'Welcome to POD-7',
 })`
   width: 100%;
