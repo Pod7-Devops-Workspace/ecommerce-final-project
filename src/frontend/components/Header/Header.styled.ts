@@ -47,7 +47,7 @@ export const BrandImg = styled.img.attrs({
   alt: 'POD 7',
 })`
   width: 280px;
-  height: 200px;
+  height: 100px;
 `;
 
 export const Controls = styled.div`
