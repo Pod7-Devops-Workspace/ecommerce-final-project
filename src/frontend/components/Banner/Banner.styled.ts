@@ -16,7 +16,7 @@ export const Banner = styled.div`
 `;
 
 export const BannerImg = styled.img.attrs({
-  src: '/images/POD-7 Image.png',
+  src: '/images/POD-7 image.png',
   alt: 'Welcome to POD-7',
 })`
   width: 100%;
