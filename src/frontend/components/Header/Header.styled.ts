@@ -46,7 +46,7 @@ export const BrandImg = styled.img.attrs({
   src: '/images/POD 7 E-Commerce Logo.png',
   alt: 'POD 7',
 })`
-  width: 280px;
+  width: 100px;
   height: 100px;
 `;
 
