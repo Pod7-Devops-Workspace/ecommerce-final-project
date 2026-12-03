@@ -11,7 +11,7 @@ const Banner = () => {
         <S.BannerImg />
       </S.ImageContainer>
       <S.TextContainer>
-        <S.Title>Welcome to POD 7 E-commerce website</S.Title>
+        <S.Title>Welcome to POD 7 <br>E-commerce</> website</S.Title>
         <Link href="#hot-products"><S.GoShoppingButton>Start shopping</S.GoShoppingButton></Link>
       </S.TextContainer>
     </S.Banner>
